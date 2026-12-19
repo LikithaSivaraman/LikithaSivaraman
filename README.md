@@ -76,7 +76,9 @@ Currently, I'm strengthening my DevOps skills through hands-on projects involvin
   </a>
 </p>
 
-📧 Email: chilikas2019@gmail.com , Linkedin:https://www.linkedin.com/in/chitralikitha-s-ab98b1270/
+##
+- 📧 Email: chilikas2019@gmail.com
+- Linkedin:https://www.linkedin.com/in/chitralikitha-s-ab98b1270/
 ---
 
 Thanks for visiting my profile! 😊

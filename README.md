@@ -17,9 +17,9 @@ Currently, I'm strengthening my DevOps skills through hands-on projects involvin
 - 💻 Interested in Cloud Computing and DevOps Engineering.
 - ☁️ Learning and working with AWS and Microsoft Azure.
 - 🐳 Hands-on experience with Docker and Kubernetes.
-- ⚙️ Practising CI/CD automation using Jenkins, Github Actions
+- ⚙️ Building CI/CD automation using Jenkins, Github Actions
 - 🏗️ Exploring Infrastructure as Code using Terraform.
-- 🐧 Learning Linux administration and shell scripting.
+- 🐧 Hands-on in Linux administration and shell scripting.
 - 🔄 Interested in GitOps, automation, and cloud-native technologies.
 - 🎯 Goal: Build reliable, scalable, and automated cloud infrastructure.
 
@@ -76,9 +76,7 @@ Currently, I'm strengthening my DevOps skills through hands-on projects involvin
   </a>
 </p>
 
-📧 Email: chilikas2019@gmail.com
-
-<img width="25" height="25" alt="image" src="https://github.com/user-attachments/assets/dc829109-efe5-4dc8-a59a-13b39d27c2b0" />  Linkedin:https://www.linkedin.com/in/chitralikitha-s-ab98b1270/
+📧 Email: chilikas2019@gmail.com , Linkedin:https://www.linkedin.com/in/chitralikitha-s-ab98b1270/
 ---
 
 Thanks for visiting my profile! 😊
